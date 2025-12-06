@@ -1,0 +1,378 @@
+/* ===== BOTÃO FIXO DO WHATSAPP ===== */
+/* Botão que fica sempre visível no canto da tela */
+.whatsapp-fixo {
+    position: fixed; /* Fica fixo na tela (não se move ao rolar) */
+    bottom: 30px; /* Distância de 30px da parte inferior da tela */
+    right: 30px; /* Distância de 30px da parte direita da tela */
+    width: 60px; /* Largura de 60px */
+    height: 60px; /* Altura de 60px */
+    background-color: #25D366; /* Cor verde do WhatsApp */
+    color: white; /* Cor do ícone branca */
+    border-radius: 50%; /* Deixa redondo (50% faz círculo perfeito) */
+    display: flex; /* Ativa flexbox */
+    justify-content: center; /* Centraliza ícone horizontalmente */
+    align-items: center; /* Centraliza ícone verticalmente */
+    font-size: 30px; /* Tamanho do ícone */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra para destacar o botão */
+    transition: transform 0.3s; /* Transição suave de 0.3 segundos */
+    z-index: 1000; /* Fica acima de todos os elementos (valor alto) */
+}
+
+.whatsapp-fixo:hover {
+    transform: scale(1.1); /* Aumenta 10% ao passar o mouse */
+    background-color: #128c49; /* Verde mais escuro ao passar o mouse */
+}
+
+/* ===== RESET BÁSICO ===== */
+/* Remove margens e espaçamentos padrão do navegador */
+* {
+    margin: 0; /* Remove margem externa de todos os elementos */
+    padding: 0; /* Remove espaçamento interno de todos os elementos */
+    box-sizing: border-box; /* Faz width e height incluírem padding e border */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Define fonte padrão do site */
+    color: #333; /* Cor do texto (cinza escuro) */
+}
+
+
+
+
+/* ===== CABEÇALHO ===== */
+
+* {
+    margin: 0; /* Remove margem externa de todos os elementos */
+    padding: 0; /* Remove espaçamento interno de todos os elementos */
+    box-sizing: border-box; /* Faz width e height incluírem padding e border */
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif  ; /* Define fonte padrão do site */
+    color: #fffcfc; /* Cor do texto (cinza escuro) */
+    text-align: center;
+    background-color: rgb(51, 3, 3);
+}
+
+
+header {
+    background-color: #310e0a; /* Cor de fundo vermelha */
+    color: rgb(255, 255, 255); /* Cor do texto branca */
+    padding: 30px; /* Espaçamento interno de 20px em todos os lados */
+    display: flex; /* Ativa o flexbox */
+    justify-content: space-between; /* Distribui espaço entre logo e menu */
+    align-items: center; /* Alinha itens verticalmente no centro */
+}
+
+header h1 {
+    font-size: 50px; /* Tamanho da fonte do título */
+}
+
+header nav {
+    display: flex; /* Ativa flexbox no menu */
+    gap: 30px; /* Espaçamento de 30px entre cada link */
+}
+
+header nav a {
+    color: rgb(255, 255, 255); /* Cor dos links branca */
+    text-decoration: none; /* Remove sublinhado dos links */
+    font-size: 18px; /* Tamanho da fonte dos links */
+}
+
+header nav a:hover {
+    text-decoration: underline; /* Adiciona sublinhado ao passar o mouse */
+}
+
+body {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif  ; /* Define fonte padrão do site */
+    color: #333; /* Cor do texto (cinza escuro) */
+}
+
+#home img {
+    width: 60%; /* Imagem ocupa 100% da largura do container */
+    max-width: 400px; /* Largura máxima de 600px (tamanho maior e melhor) */
+    border-radius: 10px; /* Bordas arredondadas de 10px */
+    animation: flutuar 3s ease-in-out infinite; /* Aplica animação de flutuar */
+    border: 5px solid#000000;
+}
+
+
+
+
+#home h2 {
+    border-radius: 50%;
+    font-size: 40px; /* Tamanho da fonte do título */
+    margin-bottom: 20px; /* Margem inferior de 20px */
+    color:#e9d7a7e7; /* Cor vermelha do título */
+    
+    
+    
+    
+}
+
+#home p {
+    font-size: 20px; /* Tamanho da fonte do parágrafo */
+    margin-bottom: 30px; /* Margem inferior de 30px */
+    color: #ffffffe7;
+}
+
+
+
+#sobre{
+    background-color: #200404;
+    border-radius: 4%;
+    margin-left: 30px;
+    margin-right: 30px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+    padding: 70px;
+    border: 5px solid#000000;
+
+}
+
+
+
+#sobre img {
+
+    width: 100%; /* Imagem ocupa 100% da largura do container */
+    max-width: 500px; /* Largura máxima de 500px (não fica gigante) */
+    
+}
+
+
+#sobre h2 {
+    font-size: 35px; /* Tamanho da fonte do título */
+    margin-bottom: 20px; /* Margem inferior de 20px */
+    color: #e9d7a7e7;
+    
+}
+
+
+#sobre p {
+    font-size: 18px; /* Tamanho da fonte do parágrafo */
+    margin-bottom: 15px; /* Margem inferior de 15px */
+    line-height: 1.6; /* Altura da linha (espaçamento entre linhas de texto) */
+    color: #ffffffe7;
+}
+
+             
+/* ===== SEÇÃO CARDÁPIO ===== */
+#cardapio {
+    padding: 80px 50px; /* Espaçamento interno: 80px em cima/baixo, 50px nas laterais */
+}
+
+#cardapio h2 {
+    text-align: center; /* Alinha texto ao centro */
+    font-size: 35px; /* Tamanho da fonte do título */
+    margin-bottom: 50px; /* Margem inferior de 50px */
+    color: #e9d7a7e7;
+}
+
+/* Container dos pratos */
+#cardapio > div {
+    display: flex; /* Ativa flexbox */
+    justify-content: space-between; /* Distribui espaço entre os cards */
+    flex-wrap: wrap; /* Permite que os cards quebrem linha se necessário */
+}
+
+/* Cada card de prato */
+#cardapio > div > div {
+    width: 23%; /* Cada card ocupa 23% da largura (cabe 4 por linha) */
+    background-color: rgb(36, 2, 2); /* Cor de fundo branca */
+    padding: 20px; /* Espaçamento interno de 20px */
+    margin-bottom: 20px; /* Margem inferior de 20px */
+    text-align: center; /* Alinha texto ao centro */
+    border: 5px solid #000000; /* Borda de 1px sólida cinza clara */
+    transition: transform 0.3s; /* Transição suave de 0.3 segundos para animação */
+    color: #e9d7a7e7;
+}
+
+/* ANIMAÇÃO SIMPLES - Ao passar o mouse sobre o card */
+#cardapio > div > div:hover {
+    transform: scale(1.05); /* Aumenta o tamanho em 5% (fica 105% do tamanho original) */
+}
+
+#cardapio img {
+    width: 100%; /* Imagem ocupa 100% da largura do card */
+    height: 200px; /* Altura fixa de 200px */
+}
+
+#cardapio h3 {
+    font-size: 22px; /* Tamanho da fonte do nome do prato */
+    margin: 15px 0; /* Margem de 15px em cima e embaixo */
+}
+
+#cardapio p {
+    margin: 10px 0; /* Margem de 10px em cima e embaixo */
+}
+
+/* Preço do prato (último parágrafo) */
+#cardapio > div > div > p:last-child {
+    color: #200404; /* Cor vermelha */
+    font-size: 24px; /* Tamanho da fonte maior */
+    font-weight: bold; /* Texto em negrito */
+}
+
+/* ===== SEÇÃO CONTATO ===== */
+#contato {
+    padding: 80px 50px; /* Espaçamento interno: 80px em cima/baixo, 50px nas laterais */
+    background-color: #200404; /* Cor de fundo cinza claro */
+     border: 5px solid #000000; /* Borda de 1px sólida cinza clara */
+     color: #e9d7a7e7 ;
+}
+
+#contato h2 {
+    text-align: center; /* Alinha texto ao centro */
+    font-size: 35px; /* Tamanho da fonte do título */
+    margin-bottom: 50px; /* Margem inferior de 50px */
+}
+
+/* Container de informações e formulário */
+#contato > div {
+    display: flex; /* Ativa flexbox */
+    justify-content: space-between; /* Espaço entre informações e formulário */
+}
+
+#contato > div > div {
+    width: 48%; /* Cada div ocupa 48% da largura */
+}
+
+#contato h3 {
+    font-size: 20px; /* Tamanho da fonte dos subtítulos */
+    margin-top: 20px; /* Margem superior de 20px */
+    margin-bottom: 10px; /* Margem inferior de 10px */
+}
+
+#contato p {
+    font-size: 16px; /* Tamanho da fonte do texto */
+    margin-bottom: 20px; /* Margem inferior de 20px */
+}
+
+
+/* ===== FORMULÁRIO ===== */
+form {
+    display: flex; /* Ativa flexbox */
+    flex-direction: column; /* Organiza elementos em coluna (um embaixo do outro) */
+}
+
+form input,
+form textarea {
+    width: 100%; /* Largura de 100% (ocupa todo espaço disponível) */
+    padding: 15px; /* Espaçamento interno de 15px */
+    margin-bottom: 15px; /* Margem inferior de 15px */
+    border: 1px solid #ddd; /* Borda de 1px sólida cinza clara */
+    font-size: 16px; /* Tamanho da fonte */
+}
+
+form button {
+    width: 150px; /* Largura de 150px */
+    padding: 15px; /* Espaçamento interno de 15px */
+    background-color: #d63a25; /* Cor de fundo vermelha */
+    color: white; /* Cor do texto branca */
+    border: none; /* Remove borda padrão */
+    font-size: 16px; /* Tamanho da fonte */
+    cursor: pointer; /* Muda cursor para "mãozinha" ao passar o mouse */
+}
+
+form button:hover {
+    background-color: #b32e1f; /* Cor vermelha mais escura ao passar o mouse */
+}
+
+
+
+/* ===== RODAPÉ ===== */
+footer {
+    background-color: #310e0a; /* Cor de fundo cinza escuro */
+    color: #e9d7a7e7; /* Cor do texto branca */
+    text-align: center; /* Alinha texto ao centro */
+    padding: 30px; /* Espaçamento interno de 30px */
+}
+
+footer h3 {
+    font-size: 22px; /* Tamanho da fonte do título */
+    margin-bottom: 20px; /* Margem inferior de 20px */
+}
+
+
+/* ===== RESPONSIVO (MOBILE) ===== */
+/* Aplica estilos quando a tela for menor que 768px */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column; /* Muda direção para coluna (logo em cima, menu embaixo) */
+        text-align: center; /* Alinha texto ao centro */
+    }
+   
+    header nav {
+        margin-top: 20px; /* Margem superior de 20px no menu */
+    }
+   
+    #home {
+        flex-direction: column; /* Muda direção para coluna (texto em cima, imagem embaixo) */
+    }
+   
+    #home div {
+        width: 100%; /* Cada div ocupa 100% da largura */
+        margin-bottom: 30px; /* Margem inferior de 30px */
+    }
+   
+    #sobre {
+        flex-direction: column; /* Muda direção para coluna */
+    }
+   
+    #sobre div {
+        width: 100%; /* Cada div ocupa 100% da largura */
+        margin-bottom: 30px; /* Margem inferior de 30px */
+    }
+   
+    #cardapio > div > div {
+        width: 100%; /* Cada card ocupa 100% da largura (1 por linha) */
+    }
+   
+    #contato > div {
+        flex-direction: column; /* Muda direção para coluna */
+    }
+   
+    #contato > div > div {
+        width: 100%; /* Cada div ocupa 100% da largura */
+        margin-bottom: 30px; /* Margem inferior de 30px */
+    }
+   
+    /* Redes sociais responsivo */
+    .redes-sociais {
+        flex-direction: column; /* Muda direção para coluna (um embaixo do outro) */
+        gap: 15px; /* Reduz espaçamento para 15px */
+    }
+   
+    .redes-sociais a {
+        width: 80%; /* Links ocupam 80% da largura */
+        margin: 0 auto; /* Centraliza os links */
+    }
+}
+.redes-sociais {
+    display: flex; /* Ativa flexbox */
+    justify-content: center; /* Centraliza os links horizontalmente */
+    gap: 30px; /* Espaçamento de 30px entre cada link */
+    margin-bottom: 30px; /* Margem inferior de 30px */
+}
+
+.redes-sociais a {
+    color: white; /* Cor do texto branca */
+    text-decoration: none; /* Remove sublinhado dos links */
+    font-size: 20px; /* Tamanho da fonte */
+    padding: 12px 25px; /* Espaçamento interno: 12px em cima/baixo, 25px nas laterais */
+    background-color: #d63a25; /* Cor de fundo vermelha */
+    border-radius: 5px; /* Bordas arredondadas de 5px */
+    transition: background-color 0.3s, transform 0.3s; /* Transição suave na cor e tamanho */
+    display: flex; /* Ativa flexbox */
+    align-items: center; /* Alinha ícone e texto verticalmente */
+    gap: 10px; /* Espaçamento de 10px entre ícone e texto */
+}
+
+.redes-sociais a:hover {
+    background-color: #b32e1f; /* Cor vermelha mais escura ao passar o mouse */
+    transform: scale(1.05); /* Aumenta 5% ao passar o mouse */
+}
+
+.redes-sociais i {
+    font-size: 24px; /* Tamanho dos ícones */
+}
